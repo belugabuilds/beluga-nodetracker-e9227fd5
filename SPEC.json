@@ -1,0 +1,24 @@
+{
+  "title": "NodeTracker",
+  "one_liner": "A personal dashboard for discovering, bookmarking, and tracking decentralized apps and nodes on peer-to-peer networks like Freenet.",
+  "problem_statement": "As decentralized platforms like Freenet gain traction, technically curious users have no easy way to catalog and revisit the growing ecosystem of p2p apps, nodes, and projects they discover. Bookmarking scattered links across browsers and note apps creates friction and loses context. A lightweight, local-first tracker lets HN-style early adopters build a personal map of the decentralized web without needing any account or server.",
+  "target_user": "Technically sophisticated HN users who are exploring or building on decentralized platforms like Freenet and want a personal, organized reference for p2p apps and resources they discover.",
+  "features": [
+    "App/Node Catalog: Add, tag, and annotate decentralized apps or node endpoints with a name, URL/key, category tag (e.g. chat, CMS, game, search), and personal notes — all stored in localStorage.",
+    "Status Ping Checker: A one-click reachability check per entry that attempts a fetch request to the stored URL and displays last-checked timestamp and success/failure badge, giving users a lightweight liveness indicator.",
+    "Discovery Feed: A curated, hardcoded list of known Freenet ecosystem apps (River, Delta, Atlas, etc.) that users can one-click import into their personal catalog as a starting point, with the ability to add custom entries on top."
+  ],
+  "non_goals": [
+    "No real-time p2p network integration or actual Freenet protocol communication",
+    "No user accounts, login, or cloud sync of any kind",
+    "No community or social features such as sharing catalogs or upvoting apps",
+    "No backend API calls or server-side rendering beyond static Next.js export"
+  ],
+  "technical_constraints": [
+    "Client-side only — no backend, no API routes, no server-side logic",
+    "All user data persisted exclusively via localStorage",
+    "No authentication or user identity of any kind",
+    "Built as a single-page Next.js app using React and Tailwind CSS",
+    "Must function as a static export (next export compatible)"
+  ]
+}
